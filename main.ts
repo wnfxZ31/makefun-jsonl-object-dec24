@@ -29,6 +29,7 @@ const name = fs.readdirSync(inputDir)[0];
 const data = fs.readFileSync(path.join(inputDir, name));
 
 const LF = 0x0a;
+const OPEN_BRACE = 0x7b; // "{" — only byte that can start a JSON object line
 const kept = [];
 let start = 0;
 
